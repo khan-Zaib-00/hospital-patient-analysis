@@ -1,0 +1,11 @@
+Patient,Gender,Age,Disease,Days_Admitted,Bill
+Waqas,Male,26,Heart_Patient,26,26000
+Hamid,Male,25,Fever,25,25000
+Sameer,Male,25,Malaria,25,25000
+Shahab,Male,24,Infection,24,24000
+Khalid,Male,24,Typhoid,24,24000
+Fiza,Female,23,Fever,23,23000
+Kanza,Female,23,Infection,23,23000
+Sara,Female,20,Fever,20,20000
+Muskan,Female,18,Malaria,18,18000
+Ali,Male,12,Typhoid,11,11000
